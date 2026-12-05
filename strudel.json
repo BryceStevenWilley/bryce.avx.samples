@@ -36,11 +36,15 @@
     "sfx-sounds/ssxontour/Ski Patrol Sirens (3).flac",
     "sfx-sounds/ssxontour/Ski Patrol Sirens (4).flac",
     "sfx-sounds/ssxontour/Ski Patrol Sirens Stopping (1).flac",
-    "sfx-sounds/ssxontour/Ski Patrol Sirens Stopping (3).flac",
-    "sfx-sounds/ssxontour/Ski Patrol Sirens Stopping (4).flac"
+    "sfx-sounds/ssxontour/Ski Patrol Sirens Stopping (3).flac"
   ],
   "wt_fire": [
     "sfx-sounds/wt_fire/roaring-fire.mp3"
+  ],
+  "crack": [
+    "sfx-sounds/crack/LP ｜ 18＂ Standard Red Oak Slapstick (LP555) [Om-Vn_UFRP8]-1.mp3",
+    "sfx-sounds/crack/LP ｜ 18＂ Standard Red Oak Slapstick (LP555) [Om-Vn_UFRP8]-2.mp3",
+    "sfx-sounds/crack/LP ｜ 18＂ Standard Red Oak Slapstick (LP555) [Om-Vn_UFRP8]-3.mp3"
   ],
   "ButtonsErgo_down": [
     "sfx-sounds/buttons/ergo-mx/ergo-mx-down-1.mp3",
@@ -84,7 +88,7 @@
     "music/disco/Got To Have A Lot More Love.mp3"
   ],
   "chet": [
-    "music/chet/14 Everything Happens to Me.wav.mp3"
+    "music/chet/Everything Happens to Me-scat-solo.mp3"
   ],
   "chants": [
     "music/chants/01 - Philippe Herreweghe Ensemble Vocal Europeen Ensemble Organum - Listen 5th Edition - Disc 1 -Vere dignum.mp3"

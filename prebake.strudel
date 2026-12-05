@@ -1,0 +1,89 @@
+// 2026-12-06, from Desktop
+// Prebake script
+//
+// This is code that is loaded before your pattern is run.
+// You can use it to define custom functions to use in any pattern.
+// 
+// This is an initial example script. You can edit it to add 
+// your own funtions.
+//
+// To use a script shared by some other user you can use
+// the import-button or paste the script in this editor.
+
+window.registerFunc = (name, func) => {
+  strudelScope[name] = func;
+  window[name] = func;
+}
+
+const ratchet = register('ratchet', (pat) => pat.sometimes(ply(2)))
+
+window.voicings = register('voicings', (pat) => pat.voicing())
+
+window.n1 = register('n1', (pat) => {
+  var npat = n(pat);
+  return npat.withValue(hap => {
+    const nval = hap['n'];
+    const match = /^(-?\d+)([#bsfou]*)$/.exec(nval);
+    if (match) {
+      hap['n'] = Number(match[1]) - 1 + '' + match[2];
+    }
+    return hap;
+  });
+});
+
+window.SCALE = 'c:major'
+
+window.setScale = (sc) => {
+  window.SCALE = sc;
+}
+
+// apply the scale state
+Pattern.prototype.sc = function(mode) {
+  let scale = reify(window.SCALE);
+  if (mode != null) {
+    mode = reify(mode);
+    scale = scale.innerBind(([root]) => {
+      return mode.withValue(m => {
+        return [root,m];
+      })
+    })
+  }
+  return this.scale(scale);
+}
+
+Vim.defineEx('Write', 'W', function(cm) {
+  Vim.handleEx(cm, 'write');
+})
+
+
+// from Switch Angel's: https://github.com/switchangel/strudel-scripts/blob/main/prebake.strudel
+
+register('acidenv', (x, pat) => pat.lpf(100).lpenv(x * 9).lps(.2).lpd(.12).lpq(2))
+
+
+
+register('strum', (amt, pat) => {
+  return pat
+    .collect()
+    .withHaps((haps) => {
+      return flatten(
+        haps.map((hap) => {
+          const collected = hap.value;
+          if (collected.length <= 1) {
+            return group;
+          }
+          const l = collected.length - 1;
+          return collected.map((hap, idx) => {
+            const offset = amt * (2 * idx / l - 1);
+            return hap.withSpan((span) => span.withTime((t) => t + offset));
+          });
+        })
+      );
+    });
+});
+
+from tij.men: https://tij.men/strudel/prebake.js
+
+register('startFrom', (cycle, pat) => {
+    return pat.late(cycle).filterWhen(t => t.gte(cycle))
+})
