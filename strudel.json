@@ -42,16 +42,42 @@
   "wt_fire": [
     "sfx-sounds/wt_fire/roaring-fire.mp3"
   ],
-  "anritimeless-lonliness": [
+  "ButtonsErgo_down": [
+    "sfx-sounds/buttons/ergo-mx/ergo-mx-down-1.mp3",
+    "sfx-sounds/buttons/ergo-mx/ergo-mx-down-2.mp3",
+    "sfx-sounds/buttons/ergo-mx/ergo-mx-down-3.mp3",
+    "sfx-sounds/buttons/ergo-mx/ergo-mx-down-4.mp3"  
+  ], 
+  "ButtonsErgo_up": [
+    "sfx-sounds/buttons/ergo-mx/ergo-mx-up-1.mp3",
+    "sfx-sounds/buttons/ergo-mx/ergo-mx-up-2.mp3",
+    "sfx-sounds/buttons/ergo-mx/ergo-mx-up-3.mp3",
+    "sfx-sounds/buttons/ergo-mx/ergo-mx-up-4.mp3" 
+  ],
+  "ampatrol_chill": {
+    "Ab3": "music/ampatrol/05 American Patrol-1.mp3"
+  },
+  "ampatrol_loud": {
+    "F4": "music/ampatrol/05 American Patrol-3.mp3"
+  },
+  "ampatrol_long": [
+    "music/ampatrol/05 American Patrol-2.mp3",
+    "music/ampatrol/05 American Patrol-4.mp3",
+    "music/ampatrol/05 American Patrol-5.mp3"
+  ],
+  "annie": [
+    "music/annie/Tommorow-chop.mp3"
+  ],
+  "citypop-lonliness": [
     "music/citypop/citypop-0-lonliness-1.mp3",
     "music/citypop/citypop-1-lonliness-2.mp3",
     "music/citypop/citypop-2-lonliness-3.mp3"
   ],
-  "anritimeless-sad-street": [
+  "citypop-sad-street": [
     "music/citypop/citypop-3-sad-street-1.mp3",
     "music/citypop/citypop-4-sad-street-2.mp3"
   ],
-  "anritimeless-shyness-boy": [
+  "citypop-shyness-boy": [
     "music/citypop/citypop-5-shyness-boy-1.mp3"
   ],
   "disco": [
